@@ -1,0 +1,30 @@
+{
+  "id": "./",
+  "name": "mimigames",
+  "short_name": "mimigames",
+  "lang": "cs",
+  "description": "Šest klidných her na dotek pro společné objevování barev, zvuků a pohybu.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f9f2d9",
+  "theme_color": "#f9f2d9",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "./icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    },
+    {
+      "src": "./maskable.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "maskable"
+    }
+  ]
+}
